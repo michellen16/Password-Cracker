@@ -1,0 +1,3 @@
+My approach for task 2 is I tried shifting all the characters in the cipher text to see if I can find any common English words or
+patterns. From there, I brute forced substituting the rest of the letters and filling out my map. I used this method based on
+the hint we were given. After attempting to decode it, I did use an online decoder to compare my results.

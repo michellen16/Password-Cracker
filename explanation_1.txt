@@ -1,0 +1,16 @@
+For task 1, I first approached it by finding the user hash lengths. By doing this, I could determine which hashing algorithm to
+apply to the user hashes instead of brute forcing all the algorithms. As you can see in 'password_cracker.py' file, I commented the
+length of all the user hashes. From there, I checked all the users with their corresponding algorithms to see which can be decoded
+using only a hash algorithm. Users 1, 2, and 6 use hashing algorithms. I struggled with user2 for a little bit because I did not think
+to try 'blake2s' initially. For users 3, 4, 5, and 7, it was just using arrays/dicts and for-loops for the salt, leet, and ciphers.
+Overall, I think the most annoying thing I struggled with were the different algorithms you can use the same size, for example:
+'sha256' and 'sha3_256'. There were many instances where I was sure I did the code correctly, but a password was not returning until
+I changed my hash algorithm. Next, I recorded the time it took to solve each user hash:
+
+user4:starwars - 0.9694921970367432
+user5:elephant - 1.8697669506072998
+user6:midnight - 2.145324230194092
+user3:champion - 4.7673070430755615
+user2:eternity - 9.263129234313965
+user1:socrates - 17.866131067276
+user7:firewall - 28.360785961151123
