@@ -47,4 +47,4 @@ No external dependencies — both scripts use only Python's standard library (ha
 
 **Context**
 
-This was built as a coursework assignment for CS468 on password security and classical cryptanalysis, demonstrating how weak hashing choices (no salt, predictable transformations, reversible ciphers) make passwords crackable via dictionary attacks.
+This was built as a coursework assignment for CS 468 on password security and classical cryptanalysis, demonstrating how weak hashing choices (no salt, predictable transformations, reversible ciphers) make passwords crackable via dictionary attacks.
